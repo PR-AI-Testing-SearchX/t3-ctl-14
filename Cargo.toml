@@ -100,7 +100,7 @@ hex = "0.4"
 # HTTP
 reqwest = { version = "0.13", features = ["json"], default-features = false }
 axum = { version = "0.8", features = ["json"] }
-tower-http = { version = "0.6", features = ["trace", "cors", "compression-gzip"] }
+tower-http = { version = "0.7", features = ["trace", "cors", "compression-gzip"] }
 
 # JSON Web Tokens
 jsonwebtoken = { version = "10", features = ["rust_crypto"] }
